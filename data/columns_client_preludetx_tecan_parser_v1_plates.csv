@@ -1,0 +1,15 @@
+uuid
+parent_uuid
+pk
+name
+experiment_id
+id
+type
+rows
+columns
+additional_volume_value
+additional_volume_unit
+dmso_limit_value
+dmso_limit_unit
+donnot_shake
+donnot_dispense

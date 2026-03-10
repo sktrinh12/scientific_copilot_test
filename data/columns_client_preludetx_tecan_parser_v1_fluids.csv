@@ -1,0 +1,17 @@
+uuid
+parent_uuid
+pk
+name
+stock_concentration_value
+stock_concentration_unit
+solvent
+cassette_fk
+dispense_head
+volume_dispensed_value
+volume_dispensed_unit
+volume_loaded_value
+volume_loaded_unit
+source_plate
+source_well
+no_dispense
+dispense_by_volume

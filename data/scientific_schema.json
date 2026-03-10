@@ -1,0 +1,264 @@
+{
+  "client_preludetx_tecan_parser_v1_root": {
+    "columns": [
+      {
+        "column_name": "uuid",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "experiment_protocol",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "user",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "time_start",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "time_end",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "instrument_name",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "instrument_serial_number",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "instrument_software_version",
+        "data_type": "TEXT"
+      }
+    ]
+  },
+  "client_preludetx_tecan_parser_v1_plates": {
+    "columns": [
+      {
+        "column_name": "uuid",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "parent_uuid",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "pk",
+        "data_type": "INTEGER"
+      },
+      {
+        "column_name": "name",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "experiment_id",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "id",
+        "data_type": "INTEGER"
+      },
+      {
+        "column_name": "type",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "rows",
+        "data_type": "INTEGER"
+      },
+      {
+        "column_name": "columns",
+        "data_type": "INTEGER"
+      },
+      {
+        "column_name": "additional_volume_value",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "additional_volume_unit",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "dmso_limit_value",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "dmso_limit_unit",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "donnot_shake",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "donnot_dispense",
+        "data_type": "REAL"
+      }
+    ]
+  },
+  "client_preludetx_tecan_parser_v1_fluids": {
+    "columns": [
+      {
+        "column_name": "uuid",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "parent_uuid",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "pk",
+        "data_type": "INTEGER"
+      },
+      {
+        "column_name": "name",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "stock_concentration_value",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "stock_concentration_unit",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "solvent",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "cassette_fk",
+        "data_type": "INTEGER"
+      },
+      {
+        "column_name": "dispense_head",
+        "data_type": "INTEGER"
+      },
+      {
+        "column_name": "volume_dispensed_value",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "volume_dispensed_unit",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "volume_loaded_value",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "volume_loaded_unit",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "source_plate",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "source_well",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "no_dispense",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "dispense_by_volume",
+        "data_type": "REAL"
+      }
+    ]
+  },
+  "client_preludetx_tecan_parser_v1_tecan_file_data": {
+    "columns": [
+      {
+        "column_name": "uuid",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "parent_uuid",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "plate_fk",
+        "data_type": "INTEGER"
+      }
+    ]
+  },
+  "client_preludetx_tecan_parser_v1_tecan_file_data_wells": {
+    "columns": [
+      {
+        "column_name": "uuid",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "parent_uuid",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "reference",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "fluid_fk",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "dispensed_location_row_number",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "dispensed_location_column_number",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "concentration_value",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "concentration_unit",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "total_volume_dispensed_value",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "total_volume_dispensed_unit",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "total_volume_well_value",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "total_volume_well_unit",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "dmso_value",
+        "data_type": "REAL"
+      },
+      {
+        "column_name": "dmso_unit",
+        "data_type": "TEXT"
+      },
+      {
+        "column_name": "result_value",
+        "data_type": "REAL"
+      }
+    ]
+  },
+  "relationships": [
+    [
+      "client_preludetx_tecan_parser_v1_tecan_file_data",
+      "client_preludetx_tecan_parser_v1_tecan_file_root"
+    ],
+    [
+      "client_preludetx_tecan_parser_v1_tecan_file_data_wells",
+      "client_preludetx_tecan_parser_v1_tecan_file_data"
+    ]
+  ]
+}

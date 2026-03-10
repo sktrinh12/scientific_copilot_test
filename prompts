@@ -1,0 +1,8 @@
+Show me the columns in client_preludetx_tecan_parser_v1_root
+What datasets exist related to tecan experiments?
+Show 10 rows from client_preludetx_tecan_parser_v1_root
+Join tecan plates and wells to show compound concentration
+Show concentrations dispensed for experiment MCL1 CTG Plate 1
+Show the concentrations dispensed for compound PRT1000666-001
+across all wells in experiment MCL1 CTG Plate 1
+show concentration values for compound PRT1007337-001

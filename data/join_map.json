@@ -1,0 +1,37 @@
+{
+  "client_preludetx_tecan_parser_v1_root": {
+    "joins": [
+      {
+        "table": "client_preludetx_tecan_parser_v1_plates",
+        "on": "root.uuid = plates.parent_uuid"
+      }
+    ]
+  },
+
+  "client_preludetx_tecan_parser_v1_plates": {
+    "joins": [
+      {
+        "table": "client_preludetx_tecan_parser_v1_tecan_file_data",
+        "on": "plates.pk = tecan_file_data.plate_fk"
+      }
+    ]
+  },
+
+  "client_preludetx_tecan_parser_v1_tecan_file_data": {
+    "joins": [
+      {
+        "table": "client_preludetx_tecan_parser_v1_tecan_file_data_wells",
+        "on": "tecan_file_data.uuid = wells.parent_uuid"
+      }
+    ]
+  },
+
+  "client_preludetx_tecan_parser_v1_tecan_file_data_wells": {
+    "joins": [
+      {
+        "table": "client_preludetx_tecan_parser_v1_fluids",
+        "on": "wells.fluid_fk = fluids.pk"
+      }
+    ]
+  }
+}
